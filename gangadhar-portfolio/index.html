@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gangadhar Hosamani — Java Backend Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="blueprint-grid" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="nav__mark">GH<span class="nav__dot">/</span><span class="nav__mark-sub">backend</span></div>
+  <nav class="nav__links">
+    <a href="#architecture">Architecture</a>
+    <a href="#stack">Stack</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="nav__cta" href="mailto:gangadharhosamani050@gmail.com">Get in touch</a>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__copy">
+      <p class="eyebrow">// Java Backend Developer · Bangalore</p>
+      <h1 class="hero__title">
+        I build the services<br>
+        your app <span class="accent">doesn't see.</span>
+      </h1>
+      <p class="hero__sub">
+        Spring Boot, Hibernate, JPA, and microservices — designed for the traffic
+        you'll have in a year, not just the demo you're showing tomorrow.
+      </p>
+      <div class="hero__actions">
+        <a href="#architecture" class="btn btn--primary">View system design</a>
+        <a href="#contact" class="btn btn--ghost">Contact me</a>
+      </div>
+    </div>
+
+    <div class="hero__diagram" role="img" aria-label="Diagram of microservice modules connected to a central API gateway">
+      <svg viewBox="0 0 460 400" class="service-map">
+        <!-- connecting lines -->
+        <g class="links" stroke="var(--line)" stroke-width="1.4" fill="none">
+          <line x1="230" y1="200" x2="90"  y2="60"/>
+          <line x1="230" y1="200" x2="230" y2="40"/>
+          <line x1="230" y1="200" x2="370" y2="60"/>
+          <line x1="230" y1="200" x2="70"  y2="200"/>
+          <line x1="230" y1="200" x2="390" y2="200"/>
+          <line x1="230" y1="200" x2="90"  y2="340"/>
+          <line x1="230" y1="200" x2="230" y2="360"/>
+          <line x1="230" y1="200" x2="370" y2="340"/>
+        </g>
+        <!-- nodes -->
+        <g class="node node--core">
+          <circle cx="230" cy="200" r="34"/>
+          <text x="230" y="196">API</text>
+          <text x="230" y="211">Gateway</text>
+        </g>
+        <g class="node"><circle cx="90" cy="60" r="26"/><text x="90" y="58">Property</text><text x="90" y="70">Listing</text></g>
+        <g class="node"><circle cx="230" cy="40" r="26"/><text x="230" y="38">Property</text><text x="230" y="50">Search</text></g>
+        <g class="node"><circle cx="370" cy="60" r="26"/><text x="370" y="58">User Reg</text><text x="370" y="70">+ OTP</text></g>
+        <g class="node"><circle cx="70" cy="200" r="26"/><text x="70" y="204">Email</text><text x="70" y="216">Service</text></g>
+        <g class="node"><circle cx="390" cy="200" r="26"/><text x="390" y="204">Subscrip-</text><text x="390" y="216">tions</text></g>
+        <g class="node"><circle cx="90" cy="340" r="26"/><text x="90" y="338">Blogs</text></g>
+        <g class="node"><circle cx="230" cy="360" r="26"/><text x="230" y="358">Nearby</text><text x="230" y="370">Places</text></g>
+        <g class="node"><circle cx="370" cy="340" r="26"/><text x="370" y="338">Reports</text><text x="370" y="350">Excel/PDF</text></g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <section class="stack-strip" aria-label="Core technologies">
+    <span>Spring Boot</span><span>Hibernate</span><span>JPA</span><span>PostgreSQL</span><span>Kafka</span><span>AWS</span><span>Docker</span><span>JWT</span>
+  </section>
+
+  <!-- ARCHITECTURE / WORK -->
+  <section id="architecture" class="section">
+    <div class="section__head">
+      <p class="eyebrow">// Selected build</p>
+      <h2>Real estate platform, end to end</h2>
+    </div>
+
+    <div class="work-grid">
+      <article class="case">
+        <div class="case__meta">
+          <span class="case__tag">01 — Platform</span>
+          <span class="case__stack">Spring Boot · Hibernate · JPA · PostgreSQL</span>
+        </div>
+        <h3>Property listing &amp; search platform</h3>
+        <p>
+          Designed, developed, and deployed scalable Spring Boot applications supporting
+          property listings, search, subscription plans, and user registration with OTP/email verification.
+        </p>
+        <ul class="case__points">
+          <li>RESTful APIs via Spring MVC with clean Controller / Service / Repository / Payload separation</li>
+          <li>Third-party integrations for SMS, email notifications, and payment gateways</li>
+          <li>Modules for Excel/PDF reporting, subscription management, blogs, and nearby-places search</li>
+        </ul>
+      </article>
+
+      <article class="case">
+        <div class="case__meta">
+          <span class="case__tag">02 — Security &amp; scale</span>
+          <span class="case__stack">Spring Security · JWT · Microservices</span>
+        </div>
+        <h3>Auth, performance &amp; architecture</h3>
+        <p>
+          Authentication and authorization built on Spring Security with JWT, backed by a
+          microservices architecture designed for modular development and scalability.
+        </p>
+        <ul class="case__points">
+          <li>Performance improvements via Lombok, Model Mapper, and Java 8 Stream API</li>
+          <li>Entity design and ER diagrams, with persistence handled through PostgreSQL</li>
+          <li>Swagger API documentation prepared for QA and testing teams</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- STACK -->
+  <section id="stack" class="section section--muted">
+    <div class="section__head">
+      <p class="eyebrow">// Technical skills</p>
+      <h2>The stack, by layer</h2>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card">
+        <span class="skill-card__index">01</span>
+        <h4>Language</h4>
+        <p>Java 8, Java 17, SQL — core Collections, Exception Handling, and OOP design.</p>
+      </div>
+      <div class="skill-card">
+        <span class="skill-card__index">02</span>
+        <h4>Frameworks</h4>
+        <p>Spring Boot, Spring MVC, Spring Security, Hibernate, JPA.</p>
+      </div>
+      <div class="skill-card">
+        <span class="skill-card__index">03</span>
+        <h4>Data</h4>
+        <p>PostgreSQL, Oracle, MySQL, Redis — schema design and ER modeling.</p>
+      </div>
+      <div class="skill-card">
+        <span class="skill-card__index">04</span>
+        <h4>Messaging</h4>
+        <p>RabbitMQ, Kafka, and REST APIs for event-driven, service-to-service communication.</p>
+      </div>
+      <div class="skill-card">
+        <span class="skill-card__index">05</span>
+        <h4>Cloud &amp; infra</h4>
+        <p>AWS — EC2, S3, IAM, RDS, CloudWatch, ECS/EKS.</p>
+      </div>
+      <div class="skill-card">
+        <span class="skill-card__index">06</span>
+        <h4>CI/CD &amp; tools</h4>
+        <p>Jenkins, GitHub Actions, GitLab CI, Docker, Git, Maven, JIRA, Temporal.io.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <div class="section__head">
+      <p class="eyebrow">// Path so far</p>
+      <h2>Experience &amp; education</h2>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline__item">
+        <div class="timeline__date">Internship</div>
+        <div class="timeline__body">
+          <h3>Java Developer, Amdox Technologies</h3>
+          <p>Built REST/HTTP Spring Boot applications with Java, J2EE (Servlets, JSP, JDBC), and web services. Practiced Agile — daily stand-ups, defect triage, and coordination with testers for smooth delivery. Led KT sessions for new joiners and collaborated with a 5-member team via Git/GitHub.</p>
+        </div>
+      </div>
+      <div class="timeline__item">
+        <div class="timeline__date">2020 — 2023</div>
+        <div class="timeline__body">
+          <h3>Bachelor of Technology</h3>
+          <p>Srinivas University Institute of Engineering and Technology · CGPA 8.43</p>
+        </div>
+      </div>
+      <div class="timeline__item">
+        <div class="timeline__date">2017 — 2020</div>
+        <div class="timeline__body">
+          <h3>Diploma, Tool and Die Making</h3>
+          <p>CGPA 8.63</p>
+        </div>
+      </div>
+      <div class="timeline__item">
+        <div class="timeline__date">Certification</div>
+        <div class="timeline__body">
+          <h3>Java Web Development</h3>
+          <p>Back-end technologies and database interaction, covering Java, SQL, HTML, and database management for efficient data-driven applications.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section--contact">
+    <div class="contact-card">
+      <div class="contact-card__text">
+        <p class="eyebrow">// Open to opportunities</p>
+        <h2>Let's ship something reliable.</h2>
+        <p class="contact-card__sub">Bangalore, Karnataka — open to remote or on-site roles.</p>
+        <div class="contact-links">
+          <a href="mailto:gangadharhosamani050@gmail.com">gangadharhosamani050@gmail.com</a>
+          <a href="tel:+919482343019">+91 94823 43019</a>
+          <a href="https://www.linkedin.com/in/gangadhar-hosamani-9937271a1" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <span>© <span id="year"></span> Gangadhar Hosamani</span>
+  <span>Built with Spring Boot discipline &amp; ER-diagram patience</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
